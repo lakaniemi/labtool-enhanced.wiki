@@ -1,6 +1,5 @@
-Hours used (for the course)
+#Hours used (for the course)
 
 Päivämäärä   | Tunnit
------------- | ------
-Content from cell 1 | Content from cell 2
-Content in the first column | Content in the second column
+------------ | ------------
+18.3.2016 | 3h
