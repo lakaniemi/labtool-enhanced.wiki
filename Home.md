@@ -1,5 +1,6 @@
 #Hours used (for the course)
 
-Date         | Hours
------------- | ------------
-18.3.2016 | 3h
+Date         | Hours       | Additional info |
+------------ | ------------| ----------------|
+18.3.2016 | 3h | General stuff
+29.3.2016 | 6h | Some models and planning
