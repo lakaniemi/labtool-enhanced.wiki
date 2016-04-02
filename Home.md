@@ -4,3 +4,4 @@ Date         | Hours       | Additional info |
 ------------ | ------------| ----------------|
 18.3.2016 | 3h | General stuff
 29.3.2016 | 6h | Some models and planning
+2.4.2016 | 1h | Planning
