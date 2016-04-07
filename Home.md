@@ -6,3 +6,4 @@ Date         | Hours       | Additional info |
 29.3.2016 | 6h | Some models and planning
 2.4.2016 | 1h | Planning
 3.4.2016 | 8h | Worked on users, login sessions and courses
+7.4.2016 | 5h | Database schema version 1 + tests
