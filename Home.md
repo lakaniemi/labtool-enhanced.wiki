@@ -8,3 +8,4 @@ Date         | Hours       | Additional info |
 3.4.2016 | 8h | Worked on users, login sessions and courses
 7.4.2016 | 5h | Database schema version 1 + tests
 10.4.2016 | 5h | Models, fixes, course creation
+12.4.2016 | 7h | Work on participations, course lists
