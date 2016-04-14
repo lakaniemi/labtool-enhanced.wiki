@@ -9,3 +9,4 @@ Date         | Hours       | Additional info |
 7.4.2016 | 5h | Database schema version 1 + tests
 10.4.2016 | 5h | Models, fixes, course creation
 12.4.2016 | 7h | Work on participations, course lists
+14.4.2016 | 5h | More work on participations, planning
