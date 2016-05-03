@@ -13,3 +13,4 @@ Date         | Hours       | Additional info |
 20.4.2016 | 4h | Added issues on github to remember what to do, some work on code
 21.4.2016 | 6h | Added models, work on course page, refactoring
 26.4.2016 | 8h | Work on course page (added settings, fought with javascript)
+3.4.2016 | 4h | Refactoring, tests
