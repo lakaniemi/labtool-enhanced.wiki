@@ -14,3 +14,4 @@ Date         | Hours       | Additional info |
 21.4.2016 | 6h | Added models, work on course page, refactoring
 26.4.2016 | 8h | Work on course page (added settings, fought with javascript)
 3.4.2016 | 4h | Refactoring, tests
+4.4.2016 | 4h | Week advancing system, seeds, bug fixing
