@@ -15,3 +15,4 @@ Date         | Hours       | Additional info |
 26.4.2016 | 8h | Work on course page (added settings, fought with javascript)
 3.4.2016 | 4h | Refactoring, tests
 4.4.2016 | 4h | Week advancing system, seeds, bug fixing
+5.4.2016 | 2h | Random stuff, didn't really progress much :D
