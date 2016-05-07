@@ -13,6 +13,7 @@ Date         | Hours       | Additional info |
 20.4.2016 | 4h | Added issues on github to remember what to do, some work on code
 21.4.2016 | 6h | Added models, work on course page, refactoring
 26.4.2016 | 8h | Work on course page (added settings, fought with javascript)
-3.4.2016 | 4h | Refactoring, tests
-4.4.2016 | 4h | Week advancing system, seeds, bug fixing
-5.4.2016 | 2h | Random stuff, didn't really progress much :D
+3.5.2016 | 4h | Refactoring, tests
+4.5.2016 | 4h | Week advancing system, seeds, bug fixing
+5.5.2016 | 2h | Random stuff, didn't really progress much :D 
+7.5.2016 | 4h | Worked on week editing system, a few enchancements
