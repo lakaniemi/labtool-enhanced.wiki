@@ -17,3 +17,4 @@ Date         | Hours       | Additional info |
 4.5.2016 | 4h | Week advancing system, seeds, bug fixing
 5.5.2016 | 2h | Random stuff, didn't really progress much :D 
 7.5.2016 | 4h | Worked on week editing system, a few enchancements
+13.5.2016 | 6h | Simple student reviewing system + random stuff
