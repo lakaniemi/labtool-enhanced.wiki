@@ -4,7 +4,9 @@ This software is used as a teacher-student conversation tool during "laboratory"
 
 ##Usage
 
-The project is currently very WIP, and many of the big features are missing. 
+The project is currently very WIP, and many of the main features are missing. Most of the current features are located in the course admin panel. The software is currently running at http://labtool.herokuapp.com
+
+All accounts have password "lollero1", and admin account is "vlakanie", normal accounts are "mluukkai" and accounts formatted as user + number, for example "user1", "user2", ...
 
 ##Testing
 
