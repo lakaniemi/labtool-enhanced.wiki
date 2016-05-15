@@ -20,4 +20,4 @@ Date         | Hours       | Additional info |
 13.5.2016 | 6h | Simple student reviewing system + random stuff
 14-15.5.2016 | 4h | Test coverage + fixing
 
-82 hours in total
+**Total hours spent on the project during the course:** 82
